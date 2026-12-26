@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Russian voice input (GigaAM)",
+    "description": "Adds a Russian speech recognizer to the microphone in the message box. Recognition runs on this computer with the GigaAM v3 model and audio never leaves the machine. The provider and its download card live on the Plugins page of the enabled Voice input bundle: pick GigaAM v3 (русский) as the provider and Русский as the language, then press Download once if the 225 MB model is missing. A short phrase returns in about a second, with punctuation. Turning this bundle off removes the provider."
+  }
+}
