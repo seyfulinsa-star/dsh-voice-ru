@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Микрофон">
+  <defs>
+    <linearGradient id="vr-capsule" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b9bff"/>
+      <stop offset="1" stop-color="#2f62d8"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 5.5c-2.9 0-5 2.2-5 5v6.2c0 2.8 2.1 5 5 5s5-2.2 5-5V10.5c0-2.8-2.1-5-5-5z" fill="url(#vr-capsule)"/>
+  <path d="M9.5 15.8v1.4c0 4.5 3.5 8.1 7.8 8.4v3.1h-3.4a1.3 1.3 0 0 0 0 2.6h8.2a1.3 1.3 0 0 0 0-2.6h-3.4v-3.1c4.3-.3 7.8-3.9 7.8-8.4v-1.4a1.3 1.3 0 0 0-2.6 0v1.4a6.9 6.9 0 0 1-13.8 0v-1.4a1.3 1.3 0 0 0-2.6 0z" fill="#c9d8f2"/>
+  <path d="M15.6 9.2c0-.9.7-1.6 1.6-1.6h1.6c.9 0 1.6.7 1.6 1.6v.5h-4.8z" fill="#ffffff" opacity="0.75"/>
+</svg>

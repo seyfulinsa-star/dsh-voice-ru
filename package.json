@@ -1,0 +1,43 @@
+{
+  "name": "dsh-voice-ru",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Local Russian speech recognition for the DeepSeek Harness microphone, powered by GigaAM v3 (ONNX) via sherpa-onnx.",
+  "license": "MIT",
+  "author": "dsh-voice-ru contributors",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./worker": "./worker.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "worker.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "gigaam",
+    "russian",
+    "speech-to-text",
+    "sherpa-onnx"
+  ],
+  "dependencies": {
+    "sherpa-onnx-node": "1.13.8"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
